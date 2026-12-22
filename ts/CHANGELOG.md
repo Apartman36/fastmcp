@@ -1,5 +1,11 @@
 # @prefecthq/fastmcp-ts
 
+## 1.20.2
+
+### Patch Changes
+
+- b109c2a: `OpenAISamplingAdapter` now keeps all assistant text blocks when sending conversation history and preserves text alongside tool calls in both requests and responses.
+
 ## 1.20.1
 
 ### Patch Changes
